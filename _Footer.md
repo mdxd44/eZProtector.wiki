@@ -1,1 +1,1 @@
-If you need help with the plugin and the documentation doesn't help you, we now have a [**Discord**](https://discord.gg/xxxxxx) channel where you can get help!
+If you need help with the plugin and the documentation doesn't help you, we now have a [**Discord**](https://discord.gg/xxxxxx) channel where we can assist you!
