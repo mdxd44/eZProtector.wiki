@@ -4,15 +4,13 @@
 `ezprotector.bypass.*`    
 `ezprotector.notify.*`    
 ### Bypass Permissions
-`ezprotector.bypass.signhack`    
-`ezprotector.bypass.mod.wdl`    
+`ezprotector.bypass.signhack`       
 `ezprotector.bypass.mod.schematica`    
 `ezprotector.bypass.mod.damageindicators`    
 `ezprotector.bypass.mod.reiminimap`    
 `ezprotector.bypass.mod.voxelmap`    
 `ezprotector.bypass.mod.5zig`    
-`ezprotector.bypass.mod.bettersprinting`    
-`ezprotector.bypass.mod.labymod`    
+`ezprotector.bypass.mod.bettersprinting`       
 `ezprotector.bypass.mod.forge`    
 `ezprotector.bypass.mod.liteloader`    
 `ezprotector.bypass.mod.betterpvp`    
