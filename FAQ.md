@@ -18,3 +18,7 @@ The plugin is doesn't block most of the mods in version 1.7. Why? Because most o
 ### I get a lot of blank lines when I first log in. Why is that?
 
 Some mods use block codes (which are invisible strings of text in the chat) to disable themselves, this is why you receive those blank messages. There isn't anything that can be done about it. If you are really annoyed by that, you can disable the mod blocking feature.
+
+### I have blocked SmartMoving/Schematica/DamageIndicators and players can still join!
+
+SmartMoving and Schematica blockings do not work in the latest release, since I was unable to contact the developers to get information on how to block the mods. I'll try to 
