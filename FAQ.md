@@ -21,4 +21,10 @@ Some mods use block codes (which are invisible strings of text in the chat) to d
 
 ### I have blocked SmartMoving/Schematica/DamageIndicators and players can still join!
 
-SmartMoving and Schematica blockings do not work in the latest release, since I was unable to contact the developers to get information on how to block the mods. I'll try to 
+SmartMoving and Schematica blockings do not work in the latest release, since I was unable to contact the developers to get information on how to block the mods. I'll try to fix them for the next release, but I can't give any promises.
+
+DamageIndicators has a blocking implemented, which is the same as other plugins which claim to block it, but I wasn't able to see it working in my test environment. If it works for you, great! If it doesn't though, there's not really much I can do - the mod has been abandoned since version 1.8.0
+
+### Why did you remove WorldDownloader/LabyMod blocking 😦?
+
+I know you are probably sad that those got removed, but there is a very simple reason I did that - the mod authors already have great plugins which integrate with their mods much more deeply. Their plugins allow you to be much more flexible, by allowing you to disable individual features (and in the case of WorldDownloader, disabling the features instead of kicking the player!), and not all or none like it was with eZProtector. Also, since they're first-party plugins, if something is changed in the mod, an update for their plugins will come instantly, versus 1-3 days on eZProtector.
