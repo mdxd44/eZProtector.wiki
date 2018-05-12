@@ -6,6 +6,8 @@ Also, here is a list of mods that won't be added to the plugin in the forseeable
 * WorldDownloader (the author has published his own plugin [here](https://www.spigotmc.org/resources/world-downloader-api-wdlcompanion.19950/))
 * LabyMod (the authors have published their own plugin [here](https://www.spigotmc.org/resources/labymod-server-api.52423/))
 * JourneyMap (no way to currently implement blocking)
+* ToroHealth (no way to currently implement blocking)
+* Any mod that doesn't have an English website.
 
 ### Can you block [hacked client name]?
 
