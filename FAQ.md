@@ -1,3 +1,9 @@
+### What are the commands/permissions for this plugin?
+
+The plugin only has one command - `/ezp` with an argument "reload" (so, `/ezp reload`)
+
+All of the permissions can be found [here](https://github.com/DoNotSpamPls/eZProtector/wiki/Permissions)
+
 ### Will you implement blocking for [mod name]?
 
 You can open an issue to suggest a mod to be added, although I can't give a guarantee that it will be added. Blocking a mod is a complicated process, requiring me to contact the mod authors, find out if there is a way to block and implement it. 
