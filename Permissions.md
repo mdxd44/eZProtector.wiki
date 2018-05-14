@@ -24,8 +24,7 @@
 `ezprotector.bypass.command.unknown`    
 `ezprotector.bypass.command.about`    
 ### Notify Permissions
-`ezprotector.notify.signhack`    
-`ezprotector.notify.mod.wdl`    
+`ezprotector.notify.signhack`      
 `ezprotector.notify.blockedcommands`    
 `ezprotector.notify.hiddensyntaxes`    
 `ezprotector.notify.command.plugins`    
