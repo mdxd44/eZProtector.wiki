@@ -27,9 +27,9 @@ The plugin is doesn't block most of the mods in version 1.7. Why? Because most o
 
 Some mods use block codes (which are invisible strings of text in the chat) to disable themselves, this is why you receive those blank messages. There isn't anything that can be done about it. If you are really annoyed by that, you can disable the mod blocking feature.
 
-### I have blocked SmartMoving/Schematica/DamageIndicators and players can still join!
+### I have blocked SmartMoving/DamageIndicators and players can still join!
 
-SmartMoving and Schematica blockings do not work in the latest release, since I was unable to contact the developers to get information on how to block the mods. I'll try to fix them for the next release, but I can't give any promises.
+The SmartMoving block doesn't work in the latest release, since I was unable to contact the developer to get information on how to block the mod. I'll try to fix them for the next release, but I can't give any promises.
 
 DamageIndicators has a blocking implemented, which is the same as other plugins which claim to block it, but I wasn't able to see it working in my test environment. If it works for you, great! If it doesn't though, there's not really much I can do - the mod has been abandoned since version 1.8.0
 
