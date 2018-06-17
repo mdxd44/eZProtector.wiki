@@ -17,6 +17,7 @@ Also, here is a list of mods that won't be added to the plugin in the forseeable
 * LabyMod (the authors have published their own plugin [here](https://www.spigotmc.org/resources/labymod-server-api.52423/))
 * JourneyMap (no way to currently implement blocking)
 * ToroHealth (no way to currently implement blocking)
+* Badlion Client (sent them an email, never got a reply)
 * Any mod that doesn't have an English website.
 
 ### Can you block [hacked client name]?
