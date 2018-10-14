@@ -2,9 +2,9 @@
 
 Chances are you haven't installed [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/). Do that now.
 
-### Why did you remove WorldDownloader/LabyMod blocking?
+### Why did you remove LabyMod blocking?
 
-I know you are probably sad that those got removed, but there is a very simple reason I did that - the mod authors already have great plugins which integrate with their mods much more deeply. Their plugins allow you to be much more flexible, by allowing you to disable individual features (and in the case of WorldDownloader, disabling the features instead of kicking the player!), and not all or none like it was with eZProtector. Also, since they're first-party plugins, if something is changed in the mod, an update for their plugins will come instantly, versus 1-3 days on eZProtector.
+I know you are probably sad that it got removed, but there is a very simple reason I did that - the mod authors already have a great plugin which integrates with their mod much more deeply. Their plugin allow you to be much more flexible, by allowing you to disable individual features without kicking the player, and not all or none like it was with eZProtector. Also, since it's a first-party plugin, if something is changed in the mod, an update for their plugin will come instantly, unlike eZProtector.
 
 ### What are the commands/permissions for this plugin?
 
