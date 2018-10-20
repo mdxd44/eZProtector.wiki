@@ -29,6 +29,6 @@ Also, here is a list of mods that won't be added to the plugin in the forseeable
 
 It is not 100% guaranteed that eZProtector will completely block the mods, because anyone with a bit of Java knowledge can just remove the code that tells eZProtector that the mod exists. Also, if you are on 1.7, that version is not supported anymore, so mod blocking won't work for most mods.
 
-### I get a lot of blank lines when I first log in. Why is that?
+### I get one/two blank lines when I first log in. Why is that?
 
 Some mods use block codes (which are invisible strings of text in the chat) to disable themselves, this is why you receive those blank messages. There isn't anything that can be done about it. If you are really annoyed by that, you can disable the mod blocking feature.
