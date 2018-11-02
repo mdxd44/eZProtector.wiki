@@ -19,6 +19,7 @@ Also, here is a list of mods that won't be added to the plugin in the forseeable
 * JourneyMap (no way to currently implement blocking)
 * ToroHealth (no way to currently implement blocking)
 * Badlion Client (sent them an email, never got a reply)
+* Any iChun mods (no way to currently implement blocking)
 * Any mod that doesn't have an English website.
 
 ### Can you block [hacked client name]?
