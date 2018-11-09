@@ -33,3 +33,7 @@ It is not 100% guaranteed that eZProtector will completely block the mods, becau
 ### I get one/two blank lines when I first log in. Why is that?
 
 Some mods use block codes (which are invisible strings of text in the chat) to disable themselves, this is why you receive those blank messages. There isn't anything that can be done about it. If you are really annoyed by that, you can disable the mod blocking feature.
+
+### The plugin doesn't work on BungeeCord/Waterfall!
+
+eZProtector is **not** a BungeeCord plugin, it's a Bukkit/Spigot one, because BungeeCord has some API limitations which make it very hard for me to port the plugin. If your server uses BungeeCord, feel free to put eZProtector in each of the backend servers - there shouldn't be any issues with that.
