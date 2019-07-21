@@ -4,9 +4,7 @@ I know you are probably sad that it got removed, but there is a very simple reas
 
 Initially I had removed WorldDownloader blocking too, but I've reimplemented it due to high demand.
 
-### What are the commands/permissions for this plugin?
-
-The plugin only has one command - `/ezp` with an argument "reload" (so, `/ezp reload`)
+### What are the permissions for this plugin?
 
 All of the permissions can be found [here](https://github.com/DoNotSpamPls/eZProtector/wiki/Permissions)
 
@@ -28,12 +26,8 @@ Also, here is a list of mods that won't be added to the plugin in the forseeable
 
 ### I have blocked [mod name] in the config yet players can still join!
 
-It is not 100% guaranteed that eZProtector will completely block the mods, because anyone with a bit of Java knowledge can just remove the code that tells eZProtector that the mod exists. Also, if you are on 1.7, that version is not supported anymore, so mod blocking won't work for most mods.
+It is not 100% guaranteed that eZProtector will completely block the mods, because anyone with a bit of Java knowledge can just remove the code that tells eZProtector that the mod exists.
 
-### I get one/two blank lines when I first log in. Why is that?
+### I get blank lines when I first log in. Why is that?
 
 Some mods use block codes (which are invisible strings of text in the chat) to disable themselves, this is why you receive those blank messages. There isn't anything that can be done about it. If you are really annoyed by that, you can disable the mod blocking feature.
-
-### The plugin doesn't work on BungeeCord/Waterfall!
-
-eZProtector is **not** a BungeeCord plugin, it's a Bukkit/Spigot one, because BungeeCord has some API limitations which make it very hard for me to port the plugin. If your server uses BungeeCord, feel free to put eZProtector in each of the backend servers - there shouldn't be any issues with that.
