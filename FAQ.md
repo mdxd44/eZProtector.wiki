@@ -28,4 +28,4 @@ It is not 100% guaranteed that eZProtector will completely block the mods, becau
 
 ### I get blank lines when I first log in. Why is that?
 
-Some mods use block codes (which are invisible strings of text in the chat) to disable themselves, this is why you receive those blank messages. There isn't anything that can be done about it. If you are really annoyed by that, you can disable the mod blocking feature.
+The reason is that the plugin sends a special kind of message called "block codes" (invisible strings of text in the chat) to the players if you have enabled either the BetterPvP or VoxelMap mod block features.If you are really annoyed by that, you can disable the blocks for those two mods.
